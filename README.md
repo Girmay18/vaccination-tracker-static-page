@@ -5,7 +5,12 @@ A simple, responsive **web-based Vaccination Tracker** designed to help individu
 This project is built using **HTML, CSS, and JavaScript** with a modern, clean UI.  
 
 ---
+## 🌐 Live Demo  
 
+👉 Check out the project live here:  
+[**Vaccination Tracker – Live Site**](https://girmay18.github.io/vaccination-tracker-static-page/)  
+
+---
 ## 🚀 Features  
 
 - ✅ **Homepage** – Introduction to the platform with a hero banner and feature highlights.  
