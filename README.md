@@ -20,23 +20,24 @@ This project is built using **HTML, CSS, and JavaScript** with a modern, clean U
 
 ## 📂 Project Structure  
 
+```plaintext
 vaccination-tracker/
-│── index.html # Home page
-│── about.html # About page
-│── vaccines.html # Vaccines information
-│── resources.html # Resources & FAQs
-│── contact.html # Contact form
+│── index.html          # Home page
+│── about.html          # About page
+│── vaccines.html       # Vaccines information
+│── resources.html      # Resources & FAQs
+│── contact.html        # Contact form
 │
 ├── css/
-│ └── style.css # Main stylesheet
+│   └── style.css       # Main stylesheet
 │
 ├── js/
-│ └── script.js # Contact form validation & image slider
+│   └── script.js       # Contact form validation & image slider
 │
 ├── assets/
-│ └── images/ # Project images (hero banners, vaccine images, etc.)
+│   └── images/         # Project images (hero banners, vaccine images, etc.)
 │
-└── README.md # Documentation
+└── README.md           # Documentation
 
 
 ---
